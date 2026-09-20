@@ -38,3 +38,7 @@ ENV/
 .DS_Store
 Thumbs.db 
 node_modules
+
+# Local generated runtime state
+frontend/.next/
+backend/logs/
